@@ -1,3 +1,3 @@
 # redesigned-octo-memory
 
-This is Sophie 
+This is Sophie developer
